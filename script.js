@@ -56,12 +56,12 @@ const cartas = [
   },
   {
     titulo: "Un agradecimiento",
-    mensaje: "Paso por acá para agradecerte por llegar a mi vida y hacerme tan feliz, eres lo más bonito que me pudo haber pasado.",
+    mensaje: "Paso por acá para agradecerte por llegar a mi vida y hacerme tan felíz, eres lo más bonito que me pudo haber pasado.",
     firma: "Te amo musho mi amorcito ♡"
   },
   {
     titulo: "Ya 2 meses de noviosss",
-    mensaje: "Hoy cumplimos 2 meses de novios, que bonito jsjs, paso tan rapido el tiempo que de la nada ya era 12 de Diciembre. Felíz 2 meses amor, te amo muchisimo y espero que estas cartitas estén haciendo tus días un poquito más especiales y bonitos.",
+    mensaje: "Hoy cumplimos 2 meses de novios, que bonito jsjs, paso tan rápido el tiempo que de la nada ya era 12 de Diciembre. Felíz 2 meses amor, te amo muchisimo y espero que éstas cartitas estén haciendo tus días un poquito más especiales y bonitos.",
     firma: "A por más meses jsjsjs♡"
   },
   {
@@ -71,7 +71,7 @@ const cartas = [
   },
   {
     titulo: "Aunque nos quieran separar",
-    mensaje: "Aunque la vida quisiera alejarnos, te buscaría una ves más, porque lo que yo siento por vos no en algo que desaparezca cuando las cosas van mal.",
+    mensaje: "Aunque la vida quisiera alejarnos, te buscaría una ves más, porque lo que yo siento por vos no es algo que desaparezca cuando las cosas van mal.",
     firma: "Siempre buscaré la manera de estar junto a tí ♡"
   },
   {
@@ -81,42 +81,42 @@ const cartas = [
   },
   {
     titulo: "Un recuerdo",
-    mensaje: "Recuerdo que el 1mer día que me pasaste una foto tuya fue como ver la luna, veía algo tan hermoso que no podía apartar la mirada, me pareciste tan hermoso que puse la foto en destacados así era más facil encontrarla jsjsjs.",
+    mensaje: "Recuerdo que el primer día que me pasaste una foto tuya fue como ver la luna, veía algo tan hermoso que no podía apartar la mirada, me pareciste tan hermoso que puse la foto en destacados así era más facil encontrarla jsjsjs.",
     firma: "Mis ojos vieron al amor de mi vida ♡"
   },
   {
     titulo: "Te quiero mucho",
-    mensaje: "¿Como no quererte? Si por vos mis ojitos volvieron a brillar, mi corazoncito volvio a sentirse feliz, cambie mi forma de solucionar las cosas, cambie mis actitudes y todo fue gracias a vos. Vos fuiste la persona que me hizo querer cambiar para no perderte, te amo con toda mi alma.",
+    mensaje: "¿Como no quererte? Si por vos mis ojitos volvieron a brillar, mi corazoncito volvio a sentirse felíz, cambié mi forma de solucionar las cosas, cambié mis actitudes y todo fue gracias a vos. Vos fuiste la persona que me hizo querer cambiar para no perderte, te amo con toda mi alma.",
     firma: "Hay mil razones para quererte y amarte ♡"
   },
   {
-    titulo: "Siempre estare al pendiente de ti",
+    titulo: "Siempre estaré al pendiente de tí",
     mensaje: "A pesar de estar ocupada, a pesar de estar haciendo mil cosas siempre pero siempre tratare de contestarte los mensajes en el menor tiempo posible, mientras tenga mi celular a disposicion todo es posible.",
     firma: "♡"
   },
   {
-    titulo: "Razones por las que te amooo",
-    mensaje: "Eres muy simpatico, gracioso, sabes entablar conversacion y aunque tus chistes no me hagan reir son una de las cosas que tambien me enamoraron de ti, seguimos con la razones, eres un chico muy comprensivo, me das mi espacio, te preocupas por mi, me dices cosas randoms que me hacen reir jsjsjs, y bueno, muchas cosas mas pero para eso tendrias que preguntarme, TE AMOOO. ",
+    titulo: "Razónes por las que te amooo",
+    mensaje: "Eres muy simpático, gracioso, sabes entablar conversación y aunque tus chistes a veces no me hagan reír son una de las cosas que tambien me enamoraron de tí, seguimos con la razones, eres un chico muy comprensivo, me das mi espacio, te preocupas por mí, me dices cosas randoms que me hacen reir jsjsjs, y bueno, muchas cosas más pero para eso tendrias que preguntarme, TE AMOOO. ",
     firma: "♡"
   },
   {
     titulo: "Si mil veces me preguntan por el amor de mi vida",
-    mensaje: "Mil veces le dire que el amor de mi vida eres tu.",
+    mensaje: "Mil veces les diré que el amor de mi vida eres tú.",
     firma: "Lo dire las veces que sean necesarias ♡"
   },
   {
-    titulo: "Mi  corazon de pollito",
-    mensaje: "Otra cartita mas jsjsjs, mi corazoncito de pollo te ama mucho mi principe, te ama demasiado, muchisimo y estoy segura que nnca dejara de amarte.",
+    titulo: "Mi corazón de pollito",
+    mensaje: "Otra cartita más jsjsjs, mi corazoncito de pollo te ama mucho mi principe, te ama demasiado, muchísimo y estoy segura que nunca dejará de amarte.",
     firma: "Muaaa, te amooo ♡"
   },
   {
     titulo: "El tiempo contigo",
     mensaje: "Adoro pasar tiempo contigo a pesar de ser atraves de una pantalla, a pesar de que sea por un rato, a pesar de que a veces no sepamos de que hablar jsjs, aprecio mucho pasar tiempo contigo y quiero seguir pasando esos momentos.",
-    firma: "Nunca me aburrire de pasar tiempo contigo♡"
+    firma: "Nunca me aburriré de pasar tiempo contigo ♡"
   },
   {
     titulo: "My moon",
-    mensaje: "Yo siempre preferi la noche, por eso para mi eres como la luna, porque solo vos puedes iluminar mi oscuridad. Desde el primer dia decidi que tu serias mi luna, que vos serias esa luna que aunque estuviera rodeada de miles de estrellas siempre la miraria.",
+    mensaje: "Yo siempre preferí la noche, por eso para mí eres como la luna, porque solo vos puedes iluminar mi oscuridad. Desde el primer día decidí que tu serías mi luna, que vos serías esa luna que aunque estuviera rodeada de miles de estrellas siempre la miraría.",
     firma: "Mi luna por siempre ♡"
   },
   {
@@ -125,23 +125,23 @@ const cartas = [
     firma: "♡"
   },
   {
-    titulo: "Feliz navidad",
-    mensaje: "Feliz Navidad mi amor, espero que tengas un bonito dia y que la pases bien bonito con tu familia, te deseo lo mejor mi niño y recuerda que te amo demasiadooo.",
-    firma: "Te amo muchisimo ♡"
+    titulo: "Felíz Navidad",
+    mensaje: "Felíz Navidad mi amor, espero que tengas un bonito día y que la pases bien bonito con tu familia, te deseo lo mejor mi niño y recuerda que te amo demasiadooo.",
+    firma: "Te amo muchísimo ♡"
   },
   {
     titulo: "Te pertenezco",
-    mensaje: "Puede ser que yo no sea lo que tu esperabas pero tu lo eres todo para mi y decidi que yo te perteneceria por el resto de mi vida, te guste o no jsjsjs.",
-    firma: "Me enloqueces amor ♡"
+    mensaje: "Puede ser que yo no sea lo que tu esperabas pero tú lo eres todo para mi y decidí que yo te pertenecería por el resto de mi vida, te guste o no jsjsjs.",
+    firma: "Me enloqueces mi amor ♡"
   },
   {
     titulo: "No soy perfecta",
-    mensaje: "No soy perfecta pero por ti haria lo que sea para poder ser perfecta para ti, con tal de hacerte feliz hago lo imposible posible.",
+    mensaje: "No soy perfecta pero por tí haría lo que sea para poder ser perfecta para vos, con tal de hacerte feliz hago lo imposible posible.",
     firma: "Lo que sea ♡"
   },
   {
     titulo: "Las palaras se quedan cortas",
-    mensaje: "Lindo se queda corto cuando se trata de ti... Porque eres hermoso, bello, divino, maravilloso y unico.",
+    mensaje: "Lindo se queda corto cuando se trata de tí... Porque eres hermoso, bello, divino, maravilloso y único.",
     firma: "Y muchas otras cosas mas jsjsjs ♡"
   },
   {
@@ -150,13 +150,13 @@ const cartas = [
     firma: "Hasta el fin de mis tiempos ♡"
   },
   {
-    titulo: "Ya ultimos dos dias jsjsjs",
+    titulo: "Ya últimos dos días jsjsjs",
     mensaje: "Muchas gracias por abrir cada cartita amor, te lo agradezco mucho, ya se termina el año y espero tener un muy buen comienzo de año contigo, te amo con todo mi corazoncito MUAAA.",
     firma: "Con todo mi amor ♡"
   },
   {
     titulo: "Chau 2026",
-    mensaje: "Espero que tengas un bonito dia mi amor, que la apses bien con tu familia y seres queridos, ultimo dia de 2026 y te queria deicr que te amo muchisimo mas que el dia que empezamos a ser pareja, la verdad eres el mejor novio del mundo y te aprecio mucho, no te vayas nunca de mi vida, TE AMOOO y fekices fiestas jsjsjs.",
+    mensaje: "Espero que tengas un bonito día mi amor, que la pases bien con tu familia y seres queridos, último día de 2026 y te quería deicr que te amo muchisimo más que el día que empezamos a ser pareja, la verdad eres el mejor novio del mundo y te aprecio mucho, no te vayas nunca de mi vida, TE AMOOO y Felices Fiestas jsjsjs.",
     firma: "A un paso de un nuevo año ♡"
   }
 ];
