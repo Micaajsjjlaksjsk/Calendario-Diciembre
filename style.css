@@ -1,0 +1,267 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --pink-bg: #fff5f7;
+  --pink-card: #ffe4ec;
+  --pink-card-hover: #ffd6e2;
+  --pink-dark: #a65370;
+  --pink-text: #795365;
+  --pink-soft: #c58da2;
+  --paper: #fffaf8;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--pink-text);
+  background:
+    radial-gradient(circle at 12% 15%, #ffe4ec 0, transparent 27rem),
+    radial-gradient(circle at 90% 85%, #fce5ed 0, transparent 25rem),
+    var(--pink-bg);
+  font-family: "DM Sans", sans-serif;
+}
+
+.page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 38px clamp(16px, 4vw, 64px) 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.eyebrow {
+  margin: 0 0 7px;
+  color: var(--pink-soft);
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  color: var(--pink-dark);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(3.2rem, 8vw, 5.8rem);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.subtitle {
+  margin: 10px 0 0;
+  font-size: 0.95rem;
+  color: #a77c8d;
+}
+
+.subtitle span,
+footer span {
+  color: #d77e9e;
+}
+
+.calendar {
+  width: min(100%, 1120px);
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: clamp(8px, 1.5vw, 17px);
+}
+
+.day-card {
+  position: relative;
+  min-height: clamp(76px, 10vw, 132px);
+  padding: 10px 5px;
+  border: 1px solid #f4cbd8;
+  border-radius: 17px;
+  background: linear-gradient(145deg, #ffedf2, var(--pink-card));
+  color: var(--pink-dark);
+  box-shadow: 0 5px 13px rgba(174, 105, 132, 0.08);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  transition: transform 180ms ease, background 180ms ease, box-shadow 180ms ease;
+  font: inherit;
+}
+
+.day-card:hover {
+  transform: translateY(-4px) rotate(-1deg);
+  background: var(--pink-card-hover);
+  box-shadow: 0 10px 20px rgba(174, 105, 132, 0.15);
+}
+
+.day-card:focus-visible,
+.close-button:focus-visible {
+  outline: 3px solid #d77e9e;
+  outline-offset: 3px;
+}
+
+.day-number {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(1.35rem, 3vw, 2rem);
+}
+
+.envelope {
+  font-size: clamp(1rem, 2vw, 1.45rem);
+  line-height: 1;
+}
+
+footer {
+  margin-top: auto;
+  padding-top: 28px;
+  color: #b58b9b;
+  font-family: "Playfair Display", Georgia, serif;
+  font-style: italic;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 220ms ease, visibility 220ms ease;
+}
+
+.modal.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(82, 48, 63, 0.42);
+  backdrop-filter: blur(5px);
+}
+
+.letter {
+  position: relative;
+  width: min(100%, 490px);
+  min-height: 350px;
+  padding: 48px clamp(25px, 7vw, 55px) 38px;
+  border: 1px solid #f3d5dd;
+  border-radius: 8px 24px 8px 24px;
+  background:
+    radial-gradient(circle at top right, #fff0f4, transparent 45%),
+    var(--paper);
+  box-shadow: 0 22px 70px rgba(66, 35, 48, 0.25);
+  text-align: center;
+  transform: translateY(18px) scale(0.97);
+  transition: transform 220ms ease;
+}
+
+.modal.open .letter {
+  transform: translateY(0) scale(1);
+}
+
+.close-button {
+  position: absolute;
+  top: 12px;
+  right: 17px;
+  border: 0;
+  background: transparent;
+  color: #b17a8e;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+.letter-decoration {
+  color: #d77e9e;
+  font-size: 1.7rem;
+}
+
+.letter-date {
+  margin: 8px 0;
+  color: #b58b9b;
+  font-size: 0.75rem;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.letter h2 {
+  margin: 8px 0 15px;
+  color: var(--pink-dark);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(1.7rem, 5vw, 2.2rem);
+  font-style: italic;
+  font-weight: 500;
+}
+
+.letter-divider {
+  width: 55px;
+  height: 1px;
+  margin: 0 auto 22px;
+  background: #e9b7c8;
+}
+
+.letter-message {
+  color: #795b68;
+  font-size: 1rem;
+  line-height: 1.8;
+  white-space: pre-wrap;
+}
+
+.letter-signature {
+  margin-top: 27px;
+  color: #b17a8e;
+  font-family: "Playfair Display", Georgia, serif;
+  font-style: italic;
+}
+
+@media (max-width: 650px) {
+  .page {
+    padding: 28px 12px 18px;
+  }
+
+  .heading {
+    margin-bottom: 22px;
+  }
+
+  .calendar {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .day-card {
+    min-height: 88px;
+    border-radius: 14px;
+  }
+}
+
+@media (max-width: 360px) {
+  .calendar {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+/* Días que todavía no están disponibles */
+.day-card.bloqueado {
+  opacity: 0.45;
+  cursor: not-allowed;
+  filter: grayscale(0.2);
+}
+
+/* Los días bloqueados no tienen efecto al pasar el mouse */
+.day-card.bloqueado:hover {
+  transform: none;
+  background: linear-gradient(145deg, #ffedf2, var(--pink-card));
+  box-shadow: 0 5px 13px rgba(174, 105, 132, 0.08);
+}
