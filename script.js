@@ -6,7 +6,7 @@
 const cartas = [
   {
     titulo: "Para empezar diciembre",
-    mensaje: "Hoy empieza diciembre y quería hacerte una pequeña sorpresa. Para empezar te queria decir que eres la persona que alegra mis dias, eres esa personita que a pesar de que a veces tenemos desacuerdos sigue ahi y la verdad te lo agradezco mucho. Te amo muchote.",
+    mensaje: "Hoy empieza diciembre y quería hacerte una pequeña sorpresa. Para empezar te quería decir que eres la persona que alegra mis días, eres esa personita que a pesar de que a veces tenemos desacuerdos sigue ahí y la verdad te lo agradezco mucho. Te amo muchote.",
     firma: "Con cariño Mica ♡"
   },
   {
@@ -16,7 +16,7 @@ const cartas = [
   },
   {
     titulo: "Un deseo, para que sepas que me importas",
-    mensaje: "Deseo que hoy te pase algo bonito, incluso si es algo chiquito porque por ahi se dice que a veces esas cosas son las que más se recuerdan. Que tengas un bonito dia amor y recuerda que con cada dia que pasa te amo mucho más que el dia anterior. ",
+    mensaje: "Deseo que hoy te pase algo bonito, incluso si es algo chiquito porque por ahi se dice que a veces esas cosas son las que más se recuerdan. Que tengas un bonito dia amor y recuerda que con cada día que pasa te amo mucho más que el dia anterior. ",
     firma: "Con amor tu mujer ♡"
   },
   {
