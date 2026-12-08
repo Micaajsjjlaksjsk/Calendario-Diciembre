@@ -41,7 +41,7 @@ const cartas = [
   },
   {
     titulo: "Un día especial",
-    mensaje: "Cada día tiene algo distinto para ofrecer. Espero que hoy sea un día con distintas cosas que te pongan feliz. Cada día mas cerca de fin de año con momentos lindos y feos pero aún así recuerda que sigues teniendo a tus seres queridos cerca y obviamnete tambien me tienes a mí, la persona que se enamoró totalmente de vos. Aúnque a veces creo que estás loquito pero aún así te amo jsjsjs",
+    mensaje: "Cada día tiene algo distinto para ofrecer. Espero que hoy sea un día con distintas cosas que te pongan feliz. Cada día mas cerca de fin de año con momentos lindos y feos pero aún así recuerda que sigues teniendo a tus seres queridos cerca y obviamente también me tienes a mí, la persona que se enamoró totalmente de vos. Aúnque a veces creo que estás loquito pero aún así te amo jsjsjs",
     firma: "Muaaa ♡"
   },
   {
