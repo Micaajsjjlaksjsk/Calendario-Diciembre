@@ -194,8 +194,7 @@ for (let day = 1; day <= 31; day++) {
   const mesActual = hoy.getMonth(); // Diciembre = 11
   const diaActual = hoy.getDate();
 
-  // Solo se desbloquea durante diciembre
-  // y únicamente hasta el día actual
+
   // Todas las cartas están desbloqueadas
 const desbloqueado = true;
 
