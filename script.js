@@ -196,12 +196,13 @@ for (let day = 1; day <= 31; day++) {
 
   // Solo se desbloquea durante diciembre
   // y únicamente hasta el día actual
-  const desbloqueado = true;
+  // Todas las cartas están desbloqueadas
+const desbloqueado = true;
 
-  if (!desbloqueado) {
+if (!desbloqueado) {
     button.disabled = true;
     button.classList.add("bloqueado");
-  }
+}
 
   // Abrir la carta solamente si está desbloqueada
   button.addEventListener("click", () => {
