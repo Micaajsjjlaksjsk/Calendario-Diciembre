@@ -140,24 +140,24 @@ const cartas = [
     firma: "Lo que sea ♡"
   },
   {
-    titulo: "Las palaras se quedan cortas",
-    mensaje: "Lindo se queda corto cuando se trata de tí... Porque eres hermoso, bello, divino, maravilloso y único.",
-    firma: "Y muchas otras cosas mas jsjsjs ♡"
+    titulo: "Esperemos q si leas",
+    mensaje: "Dudo que leas esto pero si lo estás leyendo es porque tuviste el valor de seguir leyendo algo de una persona que te amó con toda su alma... Desbloqueo todo ya q no me sirve de nada tenerlo acá sin q hayas leído lo demás, también nisiquiera ibas a terminar de leer, al pedo, nomás quería dejar algo en éste calendario ya q para algo lo hice...",
+    firma: ""
   },
   {
-    titulo: "Recordatorio",
-    mensaje: "Tal vez no me sepa expresar bien pero si se que eres el niño con el que quiero estar y amar por el resto de mi vida.",
-    firma: "Hasta el fin de mis tiempos ♡"
+    titulo: "Sigue leyendo",
+    mensaje: "Al final de todo me enteré q tú eres así y también q en realidad no me amabas, comprendí q solo fuí algo q capaz te ayudó a olvidarte de cosas q no querías recordar, comprendí q tú solo me decías q me amabas porq yo hacía lo mismo, la única diferencia fué q yo si te amaba de verdad y aunq vos no pasaras tiempo conmigo o a veces no hablabamos mucho yo te seguía esperando, te daba tu tiempo, estaba totalmente decidida a q tú y yo fueramos para siempre, cueste lo q cueste, evité tratar de alejarme de tí por cosas sin importancia, evité tratarte seco de la nada, evité q te sintieras mal por mis actitudes malas y ¿Así me pagas?",
+    firma: ""
   },
   {
-    titulo: "Ya últimos dos días jsjsjs",
-    mensaje: "Muchas gracias por abrir cada cartita amor, te lo agradezco mucho, ya se termina el año y espero tener un muy buen comienzo de año contigo, te amo con todo mi corazoncito MUAAA.",
-    firma: "Con todo mi amor ♡"
+    titulo: "Por lo menos termina de leer todo q todavía hay más",
+    mensaje: "Tiraste todo a la basura, me hubieras dicho desde un principio q no eras capaz de amarme, q no podías forzar algo q no se daba, CAMBIÉ POR TÍ, cambié para no perderte y de todos modos sucedio... Se supone q cuando uno ama a otra persona hace lo q esté a su alcance para q no se separen, pero bueno, el destino lo quiso así.",
+    firma: ""
   },
   {
     titulo: "Mrd de fin de año",
-    mensaje: "Dudo que leas esto pero si lo estás leyendo es porque tuviste el valor de seguir leyendo algo de una persona que te amó con toda su alma... Desbloqueo todo ya q no me sirve de nada tenerlo acá sin q hayas leído lo demás, también nisiquiera ibas a terminar de leer, al pedo, nomás quería dejar algo en éste calendario ya q para algo lo hice...Al final de todo me enteré q tú eres así y también q en realidad no me amabas, comprendí q solo fuí algo q capaz te ayudó a olvidarte de cosas q no querías recordar, comprendí q tú solo me decías q me amabas porq yo hacía lo mismo, la única diferencia fué q yo si te amaba de verdad y aunq vos no pasaras tiempo conmigo o a veces no hablabamos mucho yo te seguía esperando, te daba tu tiempo, estaba totalmente decidida a q tú y yo fueramos para siempre, cueste lo q cueste, evité tratar de alejarme de tí por cosas sin importancia, evité tratarte seco de la nada, evité q te sintieras mal por mis actitudes malas y ¿Así me pagas? Tiraste todo a la basura, me hubieras dicho desde un principio q no eras capaz de amarme, q no podías forzar algo q no se daba, CAMBIÉ POR TÍ, cambié para no perderte y de todos modos sucedio... Se supone q cuando uno ama a otra persona hace lo q esté a su alcance para q no se separen, pero bueno, el destino lo quiso así. Ahora yo me pregunto como mrd crees q quedé yo? Pensaste q me hacías un favor? Si pensaste eso estabas muy equivocado porq literalmente rompiste toda emperanza q quedaba en mí, recuerdo cuando decías q yo era el amor de tu vida, q me amabas, q me querías, q me amabas con toda tu alma, TODA ESA MRD TERMINÓ SIENDO UN PUTA MENTIRA, pero bueno, espero no volver a cruzarme contigo ya q dudo q yo te hable con normalidad de nuevo... Gracias por todo y por nada.",
-    firma: "Lamento decir q al parecer hubiera preferido no conocerte...Mis ilusiones con tener un futuro contigo se hicieron polvo así q nada, cagada."
+    mensaje: "Ahora yo me pregunto como mrd crees q quedé yo? Pensaste q me hacías un favor? Si pensaste eso estabas muy equivocado porq literalmente rompiste toda emperanza q quedaba en mí, recuerdo cuando decías q yo era el amor de tu vida, q me amabas, q me querías, q me amabas con toda tu alma, TODA ESA MRD TERMINÓ SIENDO UN PUTA MENTIRA, pero bueno, espero no volver a cruzarme contigo ya q dudo q yo te hable con normalidad de nuevo... Gracias por todo y por nada.",
+    firma: "Lamento decir q al parecer hubiera preferido no conocerte...Mis ilusiones con tener un futuro contigo se hicieron polvo y remataste con la bloqueada así q nada, cagada."
   }
 ];
 
