@@ -146,7 +146,7 @@ const cartas = [
   },
   {
     titulo: "Sigue leyendo",
-    mensaje: "Al final de todo me enteré q tú eres así y también q en realidad no me amabas, comprendí q solo fuí algo q capaz te ayudó a olvidarte de cosas q no querías recordar, comprendí q tú solo me decías q me amabas porq yo hacía lo mismo, la única diferencia fué q yo si te amaba de verdad y aunq vos no pasaras tiempo conmigo o a veces no hablabamos mucho yo te seguía esperando, te daba tu tiempo, estaba totalmente decidida a q tú y yo fueramos para siempre, cueste lo q cueste, evité tratar de alejarme de tí por cosas sin importancia, evité tratarte seco de la nada, evité q te sintieras mal por mis actitudes malas y ¿Así me pagas?",
+    mensaje: "Al final de todo me enteré q tú eres así y comprendí q solo fuí algo q capaz te ayudó a olvidarte de x cosas, comprendí q tú solo me decías q me amabas porq yo hacía lo mismo, la única diferencia fué q yo si te amaba de verdad, aunq vos no pasaras tiempo conmigo o a veces no habláramos mucho yo te seguía esperando,te daba tu tiempo,estaba totalmente decidida a q tú y yo fueramos para siempre,cueste lo q cueste,evité tratar de alejarme de tí,evité tratarte seco de la nada,evité muchas cosas y ¿Así me pagas?",
     firma: ""
   },
   {
